@@ -1,0 +1,61 @@
+.wishlist-header {
+    position: relative;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+#wishlist-counter {
+    background: red;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+    position: absolute;
+    top: -5px;
+    right: -10px;
+}
+.wishlist-icon {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.wishlist-items {
+    list-style: none;
+    padding: 0;
+}
+
+.wishlist-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.remove-from-wishlist {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+.product_wishlist_icon{
+    position: absolute;
+    z-index: 1;
+    top: 20px;
+    height: 26px;
+    left: 20px;
+  }
+  .product_wishlist_icon button{
+    background: transparent;
+    border: none;
+    width: 26px;
+    height: 26px;
+  }
+  .product_wishlist_icon button img.emoji{
+    width: 100% !important;
+    height: 100% !important;
+  }
